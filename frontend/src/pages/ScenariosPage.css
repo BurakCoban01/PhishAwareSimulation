@@ -1,0 +1,136 @@
+.scenarios-page {
+    padding: var(--spacing-2xl) 0;
+    min-height: calc(100vh - 70px);
+}
+
+.scenarios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.scenario-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    text-align: center;
+    position: relative;
+    transition: all var(--transition-base);
+}
+
+.scenario-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--border-glow);
+    box-shadow: var(--shadow-glow);
+}
+
+.scenario-difficulty {
+    position: absolute;
+    top: var(--spacing-md);
+    right: var(--spacing-md);
+}
+
+.scenario-icon {
+    font-size: 4rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.scenario-card h3 {
+    margin-bottom: var(--spacing-sm);
+    font-size: 1.2rem;
+}
+
+.scenario-card p {
+    font-size: 0.9rem;
+    margin-bottom: var(--spacing-md);
+    min-height: 40px;
+}
+
+.scenario-meta {
+    margin-bottom: var(--spacing-lg);
+}
+
+.scenarios-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.info-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+}
+
+.info-card h3 {
+    margin-bottom: var(--spacing-lg);
+    color: var(--primary-light);
+}
+
+.info-card ol {
+    padding-left: var(--spacing-xl);
+}
+
+.info-card li {
+    margin-bottom: var(--spacing-sm);
+    color: var(--text-secondary);
+}
+
+.info-card p {
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .scenarios-info {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Scenario Result Badges */
+.scenario-result-badge {
+    position: absolute;
+    top: var(--spacing-md);
+    left: var(--spacing-md);
+    padding: 4px 10px;
+    border-radius: var(--radius-full);
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.scenario-result-badge.success {
+    background: var(--success);
+    color: white;
+}
+
+.scenario-result-badge.danger {
+    background: var(--danger);
+    color: white;
+}
+
+.scenario-card.detected {
+    border-color: var(--success);
+}
+
+.scenario-card.fell {
+    border-color: var(--danger);
+}
+
+.completion-box {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    background: var(--success);
+    color: white;
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    margin-top: var(--spacing-lg);
+}
+
+.completion-box.empty {
+    background: var(--bg-tertiary);
+    color: var(--text-secondary);
+}

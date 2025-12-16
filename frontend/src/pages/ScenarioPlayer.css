@@ -1,0 +1,791 @@
+.scenario-player {
+    min-height: calc(100vh - 70px);
+    padding: var(--spacing-2xl) 0;
+}
+
+.scenario-player.fullscreen-mode {
+    padding: 0;
+}
+
+/* Intro */
+.scenario-intro {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    padding: var(--spacing-2xl);
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+}
+
+.intro-icon {
+    font-size: 5rem;
+    margin-bottom: var(--spacing-lg);
+}
+
+.intro-desc {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-xl);
+}
+
+.intro-info {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-2xl);
+    margin-bottom: var(--spacing-xl);
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.info-label {
+    color: var(--text-muted);
+}
+
+/* ===== FULLSCREEN SIMULATION ===== */
+.scenario-fullscreen {
+    min-height: 100vh;
+    background: #f6f8fc;
+    overflow-x: hidden;
+}
+
+/* ===== GMAIL INTERFACE ===== */
+.gmail-interface {
+    display: flex;
+    min-height: 100vh;
+    font-family: 'Roboto', 'Arial', sans-serif;
+}
+
+.gmail-sidebar {
+    width: 256px;
+    background: #f6f8fc;
+    padding: var(--spacing-md);
+    border-right: 1px solid #e0e0e0;
+}
+
+.gmail-logo {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md);
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #5f6368;
+}
+
+.gmail-icon {
+    font-size: 2rem;
+}
+
+.compose-btn {
+    width: 100%;
+    padding: var(--spacing-md) var(--spacing-xl);
+    background: #c2e7ff;
+    border: none;
+    border-radius: 16px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #001d35;
+    cursor: pointer;
+    margin: var(--spacing-md) 0;
+}
+
+.compose-btn:hover {
+    background: #a8d4f0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.gmail-nav {
+    margin-top: var(--spacing-md);
+}
+
+.gmail-nav .nav-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: 8px 24px 8px 12px;
+    border-radius: 0 16px 16px 0;
+    color: #202124;
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+.gmail-nav .nav-item:hover {
+    background: #e8eaed;
+}
+
+.gmail-nav .nav-item.active {
+    background: #d3e3fd;
+    font-weight: 700;
+}
+
+.gmail-nav .count {
+    margin-left: auto;
+    background: #c5221f;
+    color: white;
+    padding: 0 8px;
+    border-radius: 10px;
+    font-size: 0.75rem;
+}
+
+.gmail-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: white;
+}
+
+.gmail-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-md) var(--spacing-xl);
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.gmail-search {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    background: #eaf1fb;
+    padding: 10px 16px;
+    border-radius: 24px;
+    width: 500px;
+}
+
+.gmail-search input {
+    border: none;
+    background: transparent;
+    font-size: 1rem;
+    width: 100%;
+    color: #202124;
+}
+
+.gmail-user .user-avatar {
+    font-size: 2rem;
+}
+
+.email-view {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.email-toolbar {
+    display: flex;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md) var(--spacing-xl);
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.toolbar-btn {
+    padding: 8px 16px;
+    background: transparent;
+    border: none;
+    border-radius: 4px;
+    color: #5f6368;
+    cursor: pointer;
+}
+
+.toolbar-btn:hover {
+    background: #f1f3f4;
+}
+
+.email-content {
+    padding: var(--spacing-xl);
+    flex: 1;
+}
+
+.email-subject-line {
+    font-size: 1.375rem;
+    color: #202124;
+    margin-bottom: var(--spacing-lg);
+    font-weight: 400;
+}
+
+.email-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: var(--spacing-lg);
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: var(--spacing-xl);
+}
+
+.sender-info {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+.sender-avatar {
+    width: 40px;
+    height: 40px;
+    background: #e8eaed;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+.sender-name {
+    font-weight: 500;
+    color: #202124;
+}
+
+.sender-email {
+    font-size: 0.75rem;
+    color: #5f6368;
+}
+
+.email-date {
+    color: #5f6368;
+    font-size: 0.75rem;
+}
+
+.email-body-content {
+    color: #202124;
+    line-height: 1.6;
+    font-size: 0.9375rem;
+}
+
+.email-body-content p {
+    margin-bottom: var(--spacing-md);
+}
+
+.email-cta {
+    margin: var(--spacing-xl) 0;
+}
+
+.phish-button {
+    padding: var(--spacing-md) var(--spacing-2xl);
+    font-size: 1rem;
+    font-weight: 500;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.phish-button.prize {
+    background: #00a651;
+    color: white;
+}
+
+.phish-button.danger {
+    background: #c5221f;
+    color: white;
+}
+
+.phish-button.instagram {
+    background: linear-gradient(45deg, #405de6, #5851db, #833ab4, #c13584, #e1306c, #fd1d1d);
+    color: white;
+}
+
+.phish-button:not(.prize):not(.danger):not(.instagram) {
+    background: #1a73e8;
+    color: white;
+}
+
+.phish-button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.invoice-box,
+.alert-box,
+.tracking-box {
+    background: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: var(--spacing-lg);
+    margin: var(--spacing-lg) 0;
+}
+
+.alert-box {
+    background: #fef7e0;
+    border-color: #f9ab00;
+}
+
+.attachment-box {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    background: #f1f3f4;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: var(--spacing-md);
+    margin: var(--spacing-lg) 0;
+    cursor: pointer;
+}
+
+.attachment-box:hover {
+    background: #e8eaed;
+}
+
+.attachment-icon {
+    font-size: 2rem;
+}
+
+.attachment-name {
+    font-weight: 500;
+    color: #c5221f;
+}
+
+.attachment-size {
+    font-size: 0.75rem;
+    color: #5f6368;
+}
+
+.download-btn {
+    margin-left: auto;
+    padding: 8px 16px;
+    background: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.small-text {
+    font-size: 0.75rem;
+    color: #5f6368;
+}
+
+/* ===== FAKE BROWSER ===== */
+.fake-browser-fullscreen {
+    min-height: 100vh;
+    background: #f1f3f4;
+}
+
+.browser-chrome {
+    background: #dee1e6;
+    padding: 8px;
+}
+
+.browser-tabs {
+    display: flex;
+    margin-bottom: 8px;
+}
+
+.browser-tabs .tab {
+    background: white;
+    padding: 8px 16px;
+    border-radius: 8px 8px 0 0;
+    font-size: 0.875rem;
+    max-width: 200px;
+}
+
+.browser-url-bar {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 8px 16px;
+    border-radius: 24px;
+    gap: var(--spacing-sm);
+}
+
+.url-warning {
+    background: #c5221f;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+}
+
+.url-text {
+    color: #5f6368;
+    font-size: 0.875rem;
+}
+
+.fake-website-content {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.bank-login-page {
+    background: white;
+    padding: var(--spacing-2xl);
+    border-radius: 16px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.bank-logo {
+    font-size: 4rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.bank-login-page h1 {
+    color: #202124;
+    margin-bottom: var(--spacing-lg);
+    font-size: 1.5rem;
+}
+
+.warning-banner {
+    background: #fef7e0;
+    border: 1px solid #f9ab00;
+    color: #856404;
+    padding: var(--spacing-md);
+    border-radius: 8px;
+    margin-bottom: var(--spacing-xl);
+    font-size: 0.875rem;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.login-form input {
+    padding: var(--spacing-md);
+    border: 1px solid #dadce0;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.login-form input:focus {
+    border-color: #1a73e8;
+    outline: none;
+}
+
+.otp-input {
+    text-align: center;
+    font-size: 1.5rem !important;
+    letter-spacing: 0.5rem;
+}
+
+.login-submit {
+    background: #1a73e8;
+    color: white;
+    padding: var(--spacing-md);
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.login-submit:hover {
+    background: #1557b0;
+}
+
+.fake-links {
+    margin-top: var(--spacing-xl);
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-xl);
+}
+
+.fake-links a {
+    color: #1a73e8;
+    font-size: 0.875rem;
+}
+
+/* ===== POPUP SCENARIOS ===== */
+.popup-scenario-container {
+    min-height: 100vh;
+    position: relative;
+}
+
+.fake-desktop-bg {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0078d4, #00bcf2);
+    padding: var(--spacing-xl);
+}
+
+.desktop-icons {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.desktop-icon {
+    color: white;
+    font-size: 0.875rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.scary-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 60px rgba(0, 0, 0, 0.4);
+    width: 450px;
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.scary-popup.danger-popup .popup-header {
+    background: #c5221f;
+}
+
+.popup-header {
+    background: #1a73e8;
+    color: white;
+    padding: var(--spacing-md) var(--spacing-lg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.popup-close {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+.popup-body {
+    padding: var(--spacing-xl);
+    text-align: center;
+    color: #202124;
+}
+
+.popup-icon {
+    font-size: 4rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.popup-icon.blink {
+    animation: blink 0.5s infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+}
+
+.popup-body h2 {
+    margin-bottom: var(--spacing-md);
+    color: #202124;
+}
+
+.danger-title {
+    color: #c5221f !important;
+}
+
+.danger-text {
+    color: #c5221f;
+    font-weight: 600;
+}
+
+.permission-list {
+    text-align: left;
+    background: #f8f9fa;
+    padding: var(--spacing-lg);
+    border-radius: 8px;
+    margin: var(--spacing-lg) 0;
+}
+
+.permission-list div {
+    padding: var(--spacing-sm) 0;
+}
+
+.popup-buttons {
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: center;
+    margin-top: var(--spacing-lg);
+}
+
+.popup-allow {
+    padding: var(--spacing-md) var(--spacing-xl);
+    background: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.popup-deny {
+    padding: var(--spacing-md) var(--spacing-xl);
+    background: #f1f3f4;
+    color: #5f6368;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.phone-box {
+    background: #f8f9fa;
+    padding: var(--spacing-lg);
+    border-radius: 8px;
+    margin: var(--spacing-lg) 0;
+}
+
+.phone-number {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #c5221f;
+}
+
+.popup-action-btn {
+    width: 100%;
+    padding: var(--spacing-md);
+    background: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.popup-action-btn.danger {
+    background: #c5221f;
+}
+
+/* ===== REPORT SECTION (Hidden Below) ===== */
+.scenario-report-section {
+    background: var(--bg-primary);
+    padding: var(--spacing-2xl);
+    text-align: center;
+    border-top: 3px solid var(--primary);
+}
+
+.report-hint {
+    margin-bottom: var(--spacing-lg);
+}
+
+.report-hint p {
+    font-size: 1.25rem;
+    color: var(--text-primary);
+}
+
+.report-actions {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-lg);
+    flex-wrap: wrap;
+}
+
+/* ===== RESULTS ===== */
+.scenario-result {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+}
+
+.result-header {
+    padding: var(--spacing-2xl);
+    text-align: center;
+}
+
+.result-header.passed {
+    background: var(--gradient-success);
+}
+
+.result-header.failed {
+    background: var(--gradient-danger);
+}
+
+.result-icon {
+    font-size: 4rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.result-header h2 {
+    margin-bottom: var(--spacing-md);
+}
+
+.result-body {
+    padding: var(--spacing-xl);
+}
+
+.result-body h3 {
+    margin-bottom: var(--spacing-lg);
+    color: var(--primary-light);
+}
+
+.indicator-list {
+    list-style: none;
+    padding: 0;
+}
+
+.indicator-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    background: var(--bg-glass);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-sm);
+}
+
+.indicator-icon {
+    flex-shrink: 0;
+}
+
+.tips-section {
+    margin-top: var(--spacing-xl);
+    padding-top: var(--spacing-xl);
+    border-top: 1px solid var(--border-color);
+}
+
+.tips-section ul {
+    padding-left: var(--spacing-xl);
+}
+
+.tips-section li {
+    margin-bottom: var(--spacing-sm);
+    color: var(--text-secondary);
+}
+
+.result-footer {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-xl);
+    border-top: 1px solid var(--border-color);
+}
+
+/* Error Card */
+.error-card {
+    text-align: center;
+    padding: var(--spacing-2xl);
+    background: var(--bg-card);
+    border-radius: var(--radius-xl);
+    margin-top: var(--spacing-2xl);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .gmail-sidebar {
+        display: none;
+    }
+
+    .gmail-search {
+        width: 100%;
+    }
+
+    .scary-popup {
+        width: 90%;
+    }
+
+    .bank-login-page {
+        width: 90%;
+        margin: var(--spacing-lg);
+    }
+}

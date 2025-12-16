@@ -1,0 +1,57 @@
+.admin-login-page {
+    padding: var(--spacing-2xl) 0;
+    min-height: calc(100vh - 70px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.admin-login-card {
+    max-width: 400px;
+    width: 100%;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+}
+
+.admin-login-header {
+    background: linear-gradient(135deg, #1f2937, #374151);
+    padding: var(--spacing-2xl);
+    text-align: center;
+    border-bottom: 3px solid var(--warning);
+}
+
+.admin-icon {
+    font-size: 3rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.admin-login-header h1 {
+    margin-bottom: var(--spacing-sm);
+}
+
+.admin-login-header p {
+    color: var(--text-secondary);
+}
+
+.admin-login-form {
+    padding: var(--spacing-xl);
+}
+
+.admin-submit {
+    width: 100%;
+    margin-top: var(--spacing-lg);
+}
+
+.admin-info {
+    padding: var(--spacing-lg);
+    background: var(--bg-tertiary);
+    text-align: center;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.admin-info p {
+    margin-bottom: var(--spacing-xs);
+}
